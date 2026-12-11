@@ -1,0 +1,4 @@
+{"instruction":"看图收走桌上的餐具，最后擦桌子。","image":"table_scenes/table_01.png","steps":["收盘子","收杯子","擦桌子"],"before":[["收盘子","擦桌子"],["收杯子","擦桌子"]]}
+{"instruction":"看图收走桌上的餐具，最后擦桌子。","image":"table_scenes/table_02.png","steps":["收盘子","擦桌子"],"before":[["收盘子","擦桌子"]]}
+{"instruction":"看图收走桌上的餐具，最后擦桌子。","image":"table_scenes/table_03.png","steps":["收杯子","擦桌子"],"before":[["收杯子","擦桌子"]]}
+{"instruction":"只收走图里的杯子，盘子留着，先别擦桌子。","image":"table_scenes/table_01.png","steps":["收杯子"]}

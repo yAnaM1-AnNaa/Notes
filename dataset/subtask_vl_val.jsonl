@@ -1,0 +1,2 @@
+{"instruction":"把图中剩下的餐具拿走，再把桌面擦干净。","image":"table_scenes/table_04.png","steps":["收杯子","收盘子","擦桌子"],"before":[["收杯子","擦桌子"],["收盘子","擦桌子"]]}
+{"instruction":"把图中剩下的餐具拿走，再把桌面擦干净。","image":"table_scenes/table_05.png","steps":["擦桌子"]}
